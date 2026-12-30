@@ -2,11 +2,14 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    " O ",
+    " F ",
     " O ",
     " S "
   ],
   "key": {
+    "F": {
+      "item": "ombres_sauvages:fragment_ame"
+    },
     "O": {
       "item": "minecraft:obsidian"
     },
