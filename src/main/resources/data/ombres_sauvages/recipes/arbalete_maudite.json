@@ -4,7 +4,7 @@
   "pattern": [
     "ISI",
     "STS",
-    " I "
+    " F "
   ],
   "key": {
     "I": {
@@ -15,6 +15,9 @@
     },
     "T": {
       "item": "minecraft:tripwire_hook"
+    },
+    "F": {
+      "item": "ombres_sauvages:fragment_ame"
     }
   },
   "result": {
