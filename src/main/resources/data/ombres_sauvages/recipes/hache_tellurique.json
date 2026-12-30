@@ -2,13 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    "DD ",
+    "DE ",
     "DS ",
     " S "
   ],
   "key": {
     "D": {
       "item": "minecraft:diamond"
+    },
+    "E": {
+      "item": "ombres_sauvages:ecorce_ancienne"
     },
     "S": {
       "item": "minecraft:stick"
