@@ -12,9 +12,9 @@ Chaque push sur `main` lance GitHub Actions. Si la compilation réussit, le fich
 - [x] Pipeline GitHub Actions pour compiler et publier le JAR.
 - [x] Dix objets d'armes enregistrés dans le jeu et dans un onglet créatif dédié.
 - [x] Noms français et modèles d'objets de base (ils réutilisent pour l'instant l'apparence d'objets vanilla).
-- [x] Dix recettes de fabrication placées dans le dossier de données Minecraft 1.21.4.
-- [ ] Statistiques de combat et effets uniques des armes.
-- [ ] Textures et modèles 3D personnalisés.
+- [x] Dix recettes de fabrication placées dans le dossier de données Minecraft 1.21.4.\n- [x] Arc spectral et arbalète maudite basés sur les vrais objets vanilla BowItem et CrossbowItem, donc utilisables avec des flèches et des carreaux vanilla.
+- [x] Statistiques de combat différenciées et effets thématiques sur les huit armes de mêlée.
+- [ ] Textures et modèles 3D personnalisés (les modèles actuels réutilisent des modèles vanilla).
 - [ ] Cinq biomes, huit créatures hostiles, deux boss et leurs mécaniques.
 - [ ] Alliés recrutables et quatre ensembles d'armures avec bonus.
 - [ ] Tests en jeu et équilibrage.
