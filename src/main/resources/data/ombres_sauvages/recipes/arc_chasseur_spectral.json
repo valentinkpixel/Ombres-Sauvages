@@ -3,7 +3,7 @@
   "category": "equipment",
   "pattern": [
     " FS",
-    "F S",
+    "FES",
     " FS"
   ],
   "key": {
@@ -12,6 +12,9 @@
     },
     "S": {
       "item": "minecraft:string"
+    },
+    "E": {
+      "item": "ombres_sauvages:essence_brume"
     }
   },
   "result": {
