@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[54,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ombres_sauvages"
+version="0.1.0-alpha"
+displayName="Ombres Sauvages"
+authors="valentinkpixel"
+description='''Mod Minecraft Dark Fantasy pour Minecraft 1.21.4 / Forge 54.1.22.
+Projet en cours de construction : biomes, créatures, boss, alliés et équipement.'''
+
+[[dependencies.ombres_sauvages]]
+modId="forge"
+mandatory=true
+versionRange="[54.1.22,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.ombres_sauvages]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.4,1.22)"
+ordering="NONE"
+side="BOTH"
