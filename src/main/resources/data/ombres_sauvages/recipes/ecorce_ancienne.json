@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "LSL",
+    " L "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:oak_log"
+    },
+    "S": {
+      "item": "minecraft:moss_block"
+    }
+  },
+  "result": {
+    "id": "ombres_sauvages:ecorce_ancienne",
+    "count": 2
+  }
+}
