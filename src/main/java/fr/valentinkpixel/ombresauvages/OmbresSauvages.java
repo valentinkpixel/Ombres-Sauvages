@@ -28,16 +28,16 @@ public final class OmbresSauvages {
     // Première passe d'équilibrage : les armes de mêlée ont leurs propres dégâts,
     // leur vitesse d'attaque et leur durabilité. Les armes à distance restent des
     // objets de base en attendant leurs projectiles et comportements dédiés.
-    public static final RegistryObject<Item> EPEE_DES_DAMNES = meleeWeapon("epee_des_damnes", 900, 7.0, -2.5);
-    public static final RegistryObject<Item> LAME_DES_BRUMES = meleeWeapon("lame_des_brumes", 720, 6.0, -2.1);
-    public static final RegistryObject<Item> ESPADON_ROI_CENDRES = meleeWeapon("espadon_roi_des_cendres", 1200, 9.0, -3.1);
-    public static final RegistryObject<Item> HACHE_DU_BOURREAU = meleeWeapon("hache_du_bourreau", 1000, 9.0, -3.2);
-    public static final RegistryObject<Item> HACHE_TELLURIQUE = meleeWeapon("hache_tellurique", 850, 8.0, -3.0);
+    public static final RegistryObject<Item> EPEE_DES_DAMNES = meleeWeapon("epee_des_damnes", 900, 7.0, -2.5, OmbresWeaponItem.Power.WITHER);
+    public static final RegistryObject<Item> LAME_DES_BRUMES = meleeWeapon("lame_des_brumes", 720, 6.0, -2.1, OmbresWeaponItem.Power.MIST);
+    public static final RegistryObject<Item> ESPADON_ROI_CENDRES = meleeWeapon("espadon_roi_des_cendres", 1200, 9.0, -3.1, OmbresWeaponItem.Power.ASH);
+    public static final RegistryObject<Item> HACHE_DU_BOURREAU = meleeWeapon("hache_du_bourreau", 1000, 9.0, -3.2, OmbresWeaponItem.Power.EXECUTIONER);
+    public static final RegistryObject<Item> HACHE_TELLURIQUE = meleeWeapon("hache_tellurique", 850, 8.0, -3.0, OmbresWeaponItem.Power.EARTH);
     public static final RegistryObject<Item> ARC_CHASSEUR_SPECTRAL = weapon("arc_chasseur_spectral", 700);
     public static final RegistryObject<Item> ARBALETE_MAUDITE = weapon("arbalete_maudite", 800);
-    public static final RegistryObject<Item> BATON_DES_ANCIENS = meleeWeapon("baton_des_anciens", 650, 5.0, -2.0);
-    public static final RegistryObject<Item> DAGUE_DU_NEANT = meleeWeapon("dague_du_neant", 600, 5.0, -1.5);
-    public static final RegistryObject<Item> LANCE_DU_GARDIEN = meleeWeapon("lance_du_gardien", 850, 7.0, -2.7);
+    public static final RegistryObject<Item> BATON_DES_ANCIENS = meleeWeapon("baton_des_anciens", 650, 5.0, -2.0, OmbresWeaponItem.Power.ANCIENT);
+    public static final RegistryObject<Item> DAGUE_DU_NEANT = meleeWeapon("dague_du_neant", 600, 5.0, -1.5, OmbresWeaponItem.Power.VOID);
+    public static final RegistryObject<Item> LANCE_DU_GARDIEN = meleeWeapon("lance_du_gardien", 850, 7.0, -2.7, OmbresWeaponItem.Power.GUARDIAN);
 
     public static final RegistryObject<CreativeModeTab> TAB = TABS.register("ombres_sauvages",
             () -> CreativeModeTab.builder()
@@ -53,7 +53,7 @@ public final class OmbresSauvages {
     }
 
     private static RegistryObject<Item> meleeWeapon(String name, int durability,
-                                                     double damage, double attackSpeed) {
+                                                     double damage, double attackSpeed, OmbresWeaponItem.Power power) {
         ItemAttributeModifiers attributes = ItemAttributeModifiers.builder()
                 .add(Attributes.ATTACK_DAMAGE,
                         new AttributeModifier(ResourceLocation.fromNamespaceAndPath(MOD_ID, name + "_damage"),
@@ -65,7 +65,7 @@ public final class OmbresSauvages {
                         EquipmentSlotGroup.MAINHAND)
                 .build();
         return ITEMS.register(name, () -> new Item(new Item.Properties()
-                .stacksTo(1).durability(durability).attributes(attributes)));
+                .stacksTo(1).durability(durability).attributes(attributes), power));
     }
 
     public OmbresSauvages(FMLJavaModLoadingContext context) {
