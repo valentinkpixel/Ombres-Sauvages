@@ -4,10 +4,19 @@ Mod Minecraft Dark Fantasy — Minecraft 1.21.4, Forge 54.1.22, Java 21.
 
 ## Compilation automatique
 
-Chaque push sur `main` lance GitHub Actions. Le JAR compilé sera disponible dans **Actions → dernier workflow → Artifacts**, si la compilation réussit.
+Chaque push sur `main` lance GitHub Actions. Si la compilation réussit, le fichier JAR est publié comme artefact dans **Actions → dernier workflow → Artifacts**.
 
-## État du projet
+## État réel du projet
 
-Cette première base configure Forge et le pipeline de compilation. Les dix noms d'armes sont enregistrés comme objets de base, mais leurs statistiques, modèles, textures, recettes et comportements doivent encore être implémentés. Les biomes, créatures, boss, alliés et armures du cahier des charges restent à développer.
+- [x] Structure Forge et configuration Java 21.
+- [x] Pipeline GitHub Actions pour compiler et publier le JAR.
+- [x] Dix objets d'armes enregistrés dans le jeu et dans un onglet créatif dédié.
+- [x] Noms français et modèles d'objets de base (ils réutilisent pour l'instant l'apparence d'objets vanilla).
+- [x] Dix recettes de fabrication placées dans le dossier de données Minecraft 1.21.4.
+- [ ] Statistiques de combat et effets uniques des armes.
+- [ ] Textures et modèles 3D personnalisés.
+- [ ] Cinq biomes, huit créatures hostiles, deux boss et leurs mécaniques.
+- [ ] Alliés recrutables et quatre ensembles d'armures avec bonus.
+- [ ] Tests en jeu et équilibrage.
 
-**Ce dépôt n'est donc pas encore la version complète jouable du mod.**
+**Important :** le projet est en cours de développement. Les éléments cochés ne signifient pas que le mod complet demandé est terminé. Le JAR ne sera annoncé comme prêt qu'après une compilation réussie ; il faudra ensuite tester le lancement dans Minecraft.
