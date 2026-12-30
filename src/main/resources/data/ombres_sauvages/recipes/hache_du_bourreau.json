@@ -2,13 +2,16 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    "II ",
+    "IF ",
     "IS ",
     " S "
   ],
   "key": {
     "I": {
       "item": "minecraft:iron_ingot"
+    },
+    "F": {
+      "item": "ombres_sauvages:fragment_ame"
     },
     "S": {
       "item": "minecraft:stick"
