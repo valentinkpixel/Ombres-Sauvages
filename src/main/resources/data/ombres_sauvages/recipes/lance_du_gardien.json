@@ -4,7 +4,7 @@
   "pattern": [
     " F ",
     " I ",
-    " S "
+    " E "
   ],
   "key": {
     "F": {
@@ -13,8 +13,8 @@
     "I": {
       "item": "minecraft:iron_ingot"
     },
-    "S": {
-      "item": "minecraft:stick"
+    "E": {
+      "item": "ombres_sauvages:ecorce_ancienne"
     }
   },
   "result": {
