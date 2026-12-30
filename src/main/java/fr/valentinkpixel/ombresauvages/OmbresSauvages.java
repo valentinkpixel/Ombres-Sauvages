@@ -27,9 +27,8 @@ public final class OmbresSauvages {
     public static final DeferredRegister<CreativeModeTab> TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MOD_ID);
 
-    // Première passe d'équilibrage : les armes de mêlée ont leurs propres dégâts,
-    // leur vitesse d'attaque et leur durabilité. Les armes à distance restent des
-    // objets de base en attendant leurs projectiles et comportements dédiés.
+    // Armes de mêlée avec statistiques et effets dédiés ; arc et arbalète
+    // utilisent les mécaniques natives de Minecraft pour rester compatibles.
     public static final RegistryObject<Item> EPEE_DES_DAMNES = meleeWeapon("epee_des_damnes", 900, 7.0, -2.5, OmbresWeaponItem.Power.WITHER);
     public static final RegistryObject<Item> LAME_DES_BRUMES = meleeWeapon("lame_des_brumes", 720, 6.0, -2.1, OmbresWeaponItem.Power.MIST);
     public static final RegistryObject<Item> ESPADON_ROI_CENDRES = meleeWeapon("espadon_roi_des_cendres", 1200, 9.0, -3.1, OmbresWeaponItem.Power.ASH);
@@ -48,11 +47,6 @@ public final class OmbresSauvages {
                     .displayItems((parameters, output) -> ITEMS.getEntries()
                             .forEach(item -> output.accept(item.get())))
                     .build());
-
-    private static RegistryObject<Item> weapon(String name, int durability) {
-        return ITEMS.register(name, () -> new Item(new Item.Properties()
-                .stacksTo(1).durability(durability)));
-    }
 
     private static RegistryObject<Item> meleeWeapon(String name, int durability,
                                                      double damage, double attackSpeed, OmbresWeaponItem.Power power) {
