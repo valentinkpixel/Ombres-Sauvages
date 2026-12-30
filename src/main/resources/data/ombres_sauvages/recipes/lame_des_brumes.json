@@ -2,13 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    " A ",
+    " E ",
     " I ",
     " S "
   ],
   "key": {
-    "A": {
-      "item": "minecraft:amethyst_shard"
+    "E": {
+      "item": "ombres_sauvages:essence_brume"
     },
     "I": {
       "item": "minecraft:iron_ingot"
