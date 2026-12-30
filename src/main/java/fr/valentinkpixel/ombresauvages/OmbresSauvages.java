@@ -64,7 +64,7 @@ public final class OmbresSauvages {
                                 attackSpeed, AttributeModifier.Operation.ADD_VALUE),
                         EquipmentSlotGroup.MAINHAND)
                 .build();
-        return ITEMS.register(name, () -> new Item(new Item.Properties()
+        return ITEMS.register(name, () -> new OmbresWeaponItem(new Item.Properties()
                 .stacksTo(1).durability(durability).attributes(attributes), power));
     }
 
