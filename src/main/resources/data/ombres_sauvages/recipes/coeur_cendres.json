@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "BFB",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "F": {
+      "item": "minecraft:magma_cream"
+    }
+  },
+  "result": {
+    "id": "ombres_sauvages:coeur_cendres",
+    "count": 1
+  }
+}
