@@ -27,8 +27,15 @@ public final class OmbresSauvages {
     public static final DeferredRegister<CreativeModeTab> TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MOD_ID);
 
-    // Armes de mêlée avec statistiques et effets dédiés ; arc et arbalète
-    // utilisent les mécaniques natives de Minecraft pour rester compatibles.
+    // Reliques et composants de fabrication pour donner une progression au mod.
+    public static final RegistryObject<Item> FRAGMENT_AME = material("fragment_ame");
+    public static final RegistryObject<Item> COEUR_CENDRES = material("coeur_cendres");
+    public static final RegistryObject<Item> ECORCE_ANCIENNE = material("ecorce_ancienne");
+    public static final RegistryObject<Item> ESSENCE_BRUME = material("essence_brume");
+    public static final RegistryObject<Item> ECLAT_NEANT = material("eclat_neant");
+
+    // Armes de mêlée aux statistiques et effets dédiés ; arc et arbalète
+    // conservent les mécaniques natives de Minecraft.
     public static final RegistryObject<Item> EPEE_DES_DAMNES = meleeWeapon("epee_des_damnes", 900, 7.0, -2.5, OmbresWeaponItem.Power.WITHER);
     public static final RegistryObject<Item> LAME_DES_BRUMES = meleeWeapon("lame_des_brumes", 720, 6.0, -2.1, OmbresWeaponItem.Power.MIST);
     public static final RegistryObject<Item> ESPADON_ROI_CENDRES = meleeWeapon("espadon_roi_des_cendres", 1200, 9.0, -3.1, OmbresWeaponItem.Power.ASH);
@@ -47,6 +54,10 @@ public final class OmbresSauvages {
                     .displayItems((parameters, output) -> ITEMS.getEntries()
                             .forEach(item -> output.accept(item.get())))
                     .build());
+
+    private static RegistryObject<Item> material(String name) {
+        return ITEMS.register(name, () -> new Item(new Item.Properties()));
+    }
 
     private static RegistryObject<Item> meleeWeapon(String name, int durability,
                                                      double damage, double attackSpeed, OmbresWeaponItem.Power power) {
